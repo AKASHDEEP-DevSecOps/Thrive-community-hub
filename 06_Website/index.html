@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <title>Thrive Community Hub – Home</title>
+  <link rel="stylesheet" href="css/globals.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <div class="home-page" id="homePageRoot">
+    <!-- Navigation Bar -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">Thrive Community Hub</a>
+
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="services.html">Services</a>
+          <a href="events.html">Events</a>
+          <a href="resources.html">Resources</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="search-btn" id="headerSearchToggleBtn" aria-label="Search">🔍</button>
+          <button type="button" class="login-btn" id="loginDemoBtn">Login</button>
+          <button type="button" class="menu-toggle-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+        </div>
+      </div>
+
+      <div class="search-drawer" id="headerSearchDrawer" hidden>
+        <form id="headerSearchForm" class="search-form">
+          <input
+            type="search"
+            id="headerSearchInput"
+            placeholder="Search pages or topics (e.g. services, events, booking, faq)..."
+            aria-label="Search website"
+          />
+          <button type="submit">Search</button>
+          <span id="headerSearchStatus" class="search-status"></span>
+        </form>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">Supporting Health,<br />Connection and<br />Community</h1>
+          <p class="hero-subtitle">Discover wellbeing services,<br />community events and local support.</p>
+          <div class="hero-buttons">
+            <a href="services.html" class="btn-primary">Find Services</a>
+            <a href="booking.html" class="btn-success">Book Event</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="img/rectangle-150.png" alt="Community support and wellbeing" class="hero-image" />
+        </div>
+      </div>
+    </section>
+
+    <main class="container main-content">
+      <!-- Accessibility Tools Bar -->
+      <section class="accessibility-bar card" aria-label="Accessibility Tools">
+        <span class="accessibility-label">Accessibility Tools</span>
+        <div class="accessibility-controls">
+          <button type="button" class="font-size-btn" id="decreaseFontBtn" aria-label="Decrease text size">A-</button>
+          <button type="button" class="font-size-btn" id="increaseFontBtn" aria-label="Increase text size">A+</button>
+          <span class="dark-mode-label" id="darkModeLabel">Dark Mode</span>
+          <button
+            type="button"
+            class="toggle-switch"
+            id="darkModeToggleBtn"
+            role="switch"
+            aria-checked="false"
+            aria-labelledby="darkModeLabel"
+          >
+            <span class="toggle-knob"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Our Services -->
+      <section class="page-section" aria-labelledby="ourServicesHeading">
+        <h2 id="ourServicesHeading" class="section-heading centered">Our Services</h2>
+
+        <div class="services-grid">
+          <article class="card service-card">
+            <img src="img/rectangle-163.png" alt="Mental Health Support" class="service-image" />
+            <h3 class="service-title">Mental Health Support</h3>
+            <p class="service-desc">
+              Access friendly and confidential support to improve your mental wellbeing, manage stress and build emotional resilience.
+            </p>
+            <a href="services.html" class="btn-small">Learn More →</a>
+          </article>
+
+          <article class="card service-card">
+            <img src="img/rectangle-164.png" alt="Family Support" class="service-image" />
+            <h3 class="service-title">Family Support</h3>
+            <p class="service-desc">
+              Find helpful guidance, family services and community support to help families grow and thrive.
+            </p>
+            <a href="services.html" class="btn-small">Learn More →</a>
+          </article>
+
+          <article class="card service-card">
+            <img src="img/rectangle-166.png" alt="Physical Activities" class="service-image" />
+            <h3 class="service-title">Physical Activities</h3>
+            <p class="service-desc">
+              Find helpful guidance, family services and community support to help families grow and thrive.
+            </p>
+            <a href="services.html" class="btn-small">Learn More →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Search Services -->
+      <section class="page-section service-search-section" aria-labelledby="searchServicesHeading">
+        <h2 id="searchServicesHeading" class="section-heading centered">Search Services</h2>
+
+        <form class="service-search-box" id="serviceSearchForm">
+          <input
+            type="text"
+            id="serviceSearchInput"
+            placeholder="What service are you looking for?"
+            aria-label="What service are you looking for?"
+          />
+          <button type="submit" class="service-search-icon-btn" aria-label="Search services">🔍</button>
+        </form>
+        <p id="serviceSearchFeedback" class="search-feedback centered"></p>
+      </section>
+
+      <!-- Upcoming Events -->
+      <section class="page-section upcoming-events-panel" aria-labelledby="upcomingEventsHeading">
+        <div class="events-intro">
+          <h2 id="upcomingEventsHeading" class="events-panel-title">Upcoming Events</h2>
+          <p class="events-panel-desc">
+            Discover exciting activities, workshops and events happening in your community. Join us, meet new people and enjoy meaningful experiences.
+          </p>
+          <a href="events.html" class="btn-small">Learn More →</a>
+        </div>
+
+        <div class="events-cards-grid">
+          <article class="card mini-event-card">
+            <div class="mini-event-top">
+              <div class="date-badge">
+                <span class="date-month">JAN</span>
+                <span class="date-day">19</span>
+              </div>
+              <h3 class="mini-event-title">Mental Health<br />Workshop</h3>
+            </div>
+            <p class="mini-event-meta"><span class="mono-icon">◷</span> 10:00AM-12:00PM</p>
+            <p class="mini-event-meta"><span class="mono-icon">⌖</span> Community centre, London</p>
+          </article>
+
+          <article class="card mini-event-card">
+            <div class="mini-event-top">
+              <div class="date-badge">
+                <span class="date-month">JAN</span>
+                <span class="date-day">23</span>
+              </div>
+              <h3 class="mini-event-title">Family Support<br />Group</h3>
+            </div>
+            <p class="mini-event-meta"><span class="mono-icon">◷</span> 09:00AM-12:30PM</p>
+            <p class="mini-event-meta"><span class="mono-icon">⌖</span> Royal park, New York</p>
+          </article>
+
+          <article class="card mini-event-card">
+            <div class="mini-event-top">
+              <div class="date-badge">
+                <span class="date-month">JAN</span>
+                <span class="date-day">28</span>
+              </div>
+              <h3 class="mini-event-title">Community Fitness<br />Class</h3>
+            </div>
+            <p class="mini-event-meta"><span class="mono-icon">◷</span> 03:00PM-05:30PM</p>
+            <p class="mini-event-meta"><span class="mono-icon">⌖</span> Evernight City, Marula</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Success Stories -->
+      <section class="page-section" aria-labelledby="successStoriesHeading">
+        <h2 id="successStoriesHeading" class="section-heading centered">Success Stories</h2>
+        <p class="section-subtitle centered">Real stories. Real impact.</p>
+
+        <div class="stories-grid">
+          <article class="card story-card">
+            <img src="img/ellipse-2.png" alt="Minah.j" class="story-avatar" />
+            <div class="story-content">
+              <p class="story-quote">
+                “Joining the community activities helped me feel more connected and confident. I’ve met wonderful people and found support when I needed it’’
+              </p>
+              <p class="story-author">-Minah.j</p>
+            </div>
+          </article>
+
+          <article class="card story-card">
+            <img src="img/ellipse-3.png" alt="Olivia Thomas" class="story-avatar" />
+            <div class="story-content">
+              <p class="story-quote">
+                “The family support programme has made such a positive difference to our lives. We received helpful guidance, support and a welcoming community.”
+              </p>
+              <p class="story-author">-Olivia Thomas</p>
+            </div>
+          </article>
+
+          <article class="card story-card">
+            <img src="img/ellipse-4.png" alt="David von Taylor" class="story-avatar" />
+            <div class="story-content">
+              <p class="story-quote">
+                “Thrive Community Hub gave me the confidence to start a new chapter in my life. I found friendship, encouragement and the strength to believe in myself again.”
+              </p>
+              <p class="story-author">-David von Taylor</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Community News (loaded from data/news.json) -->
+      <section class="page-section" aria-labelledby="communityNewsHeading">
+        <h2 id="communityNewsHeading" class="section-heading">Community News</h2>
+        <p class="section-subtitle">Stay informed with the latest news and updates</p>
+
+        <div class="news-grid" id="communityNewsGrid">
+          <!-- Populated dynamically by js/home.js from data/news.json -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-title">Contact Us</h3>
+          <p class="footer-text">
+            Email: thrivecommunity@gmail.com<br />
+            Phone: +44 1234 565069<br />
+            Location: Community Hub
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Resources</h3>
+          <p class="footer-text">
+            <a href="resources.html">Health Resources</a><br />
+            <a href="resources.html">Community Guides</a><br />
+            <a href="faq.html">Helpful Information</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Community Hub</h3>
+          <p class="footer-text mono-text">
+            <a href="index.html">Home</a><br />
+            <a href="services.html">Services</a><br />
+            <a href="events.html">Events</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Privacy Policy</h3>
+          <p class="footer-text mono-text">
+            Your Privacy<br />
+            Data Protection<br />
+            Cookie Policy
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">TERMS &amp; CONDITIONS</h3>
+          <p class="footer-text">
+            Social Links<br />
+            Community Guidelines<br />
+            Accessibility
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/home.js"></script>
+</body>
+</html>
+```[cite: 8, 9]

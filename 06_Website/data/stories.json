@@ -1,0 +1,37 @@
+[
+  {
+    "id": "finding-confidence",
+    "category": "featured",
+    "title": "Finding Confidence\nThrough Community",
+    "summary": "Mary joined our wellness workshops and says it has completely changed her life.",
+    "fullStory": "Mary joined our wellness workshops and says it has completely changed her life. By attending weekly sessions at Thrive Community Hub, she built steady routines, connected with supportive neighbours, and felt more confident in her day-to-day wellbeing."
+  },
+  {
+    "id": "building-stronger-network",
+    "category": "featured",
+    "title": "Building a Stronger \nSupport Network",
+    "summary": "After attending our community events, James found new friends and support in his local area.",
+    "fullStory": "After attending our community events, James found new friends and support in his local area. What started as a single drop-in visit grew into lasting local connections and a welcoming support network right on his doorstep."
+  },
+  {
+    "id": "healthier-happier-life",
+    "category": "story",
+    "title": "A Healthier,\nHappier Life",
+    "summary": "Thanks to our services, Sarah has improved her mental health and wellbeing.",
+    "fullStory": "Thanks to our services, Sarah has improved her mental health and wellbeing. Having accessible guidance and a calm space to talk helped her feel more grounded and supported."
+  },
+  {
+    "id": "staying-active-later-life",
+    "category": "story",
+    "title": "Staying Active\nin Later Life",
+    "summary": "Our senior activities have helped David stay active, build friendships and feel more connected to his community.",
+    "fullStory": "Our senior activities have helped David stay active, build friendships and feel more connected to his community. Regular group sessions gave him new energy and a friendly routine to look forward to each week."
+  },
+  {
+    "id": "brighter-future-kids",
+    "category": "story",
+    "title": "A Brighter Future\nfor Our Kids",
+    "summary": "Community support has helped Emma build confidence, succeed at school and enjoy a brighter future.",
+    "fullStory": "Community support has helped Emma build confidence, succeed at school and enjoy a brighter future. Encouragement and practical activities through the hub helped her grow in confidence both in and out of class."
+  }
+]

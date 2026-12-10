@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<meta charset="utf-8" />
+
+<title>Book an Event – Thrive Community Hub</title>
+
+<link rel="stylesheet" href="css/globals.css" />
+
+<link rel="stylesheet" href="css/booking.css" />
+
+</head>
+
+<body>
+
+<div class="booking-page">
+
+<!-- A. Navigation Bar -->
+
+<header class="site-header">
+
+<div class="header-inner">
+
+<a href="index.html" class="brand-logo">Thrive Community Hub</a>
+
+
+
+<nav class="nav-links" aria-label="Main Navigation">
+
+<a href="index.html">Home</a>
+
+<a href="services.html">Services</a>
+
+<a href="events.html">Events</a>
+
+<a href="resources.html">Resources</a>
+
+<a href="faq.html">FAQ</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+
+
+<div class="header-actions">
+
+<button type="button" class="search-btn" id="searchToggleBtn" aria-label="Search">🔍</button>
+
+<button type="button" class="login-btn" id="loginDemoBtn">Login</button>
+
+<button type="button" class="menu-toggle-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+
+</div>
+
+</div>
+
+
+
+<!-- Simple front-end search bar (toggled by search button) -->
+
+<div class="search-drawer" id="searchDrawer" hidden>
+
+<form id="siteSearchForm" class="search-form">
+
+<input
+
+type="search"
+
+id="siteSearchInput"
+
+placeholder="Search events, services, or pages (e.g. Yoga, FAQ)..."
+
+aria-label="Search site"
+
+/>
+
+<button type="submit">Search</button>
+
+<span id="searchResultText" class="search-result-text"></span>
+
+</form>
+
+</div>
+
+</header>
+
+
+
+<!-- B. Hero Section & C. Four-Step Booking Progress -->
+
+<section class="hero-section">
+
+<div class="container">
+
+<h1 class="hero-title">Book an Event</h1>
+
+<p class="hero-subtitle">Complete the steps below to reserve your place</p>
+
+
+
+<div class="stepper" aria-label="Booking progress">
+
+<div class="step-item is-active" data-step="1">
+
+<span class="step-circle">1</span>
+
+<span class="step-label">Choose Event</span>
+
+</div>
+
+<div class="step-line" data-line="1"></div>
+
+
+
+<div class="step-item" data-step="2">
+
+<span class="step-circle">2</span>
+
+<span class="step-label">Choose Date</span>
+
+</div>
+
+<div class="step-line" data-line="2"></div>
+
+
+
+<div class="step-item" data-step="3">
+
+<span class="step-circle">3</span>
+
+<span class="step-label">Your Details</span>
+
+</div>
+
+<div class="step-line" data-line="3"></div>
+
+
+
+<div class="step-item" data-step="4">
+
+<span class="step-circle">4</span>
+
+<span class="step-label">Confirmation</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<main class="container main-content">
+
+<!-- D. Step 1: Event Selection (populated from data/events.json) -->
+
+<section class="step-section" aria-labelledby="step1Heading">
+
+<h2 id="step1Heading" class="section-heading">Step 1: Select an Event</h2>
+
+<div class="event-cards-grid" id="eventCardsContainer">
+
+<!-- Event cards are rendered here by js/booking.js using data/events.json -->
+
+</div>
+
+</section>
+
+
+
+<!-- E & F. Step 2: Calendar + Available Time Slots | G. Step 3: User Details Form -->
+
+<div class="two-column-grid">
+
+<!-- Left column: Calendar & Time Slots -->
+
+<section class="step-section" aria-labelledby="step2Heading">
+
+<h2 id="step2Heading" class="section-heading">Step 2: Choose Date and Time</h2>
+
+
+
+<div class="card calendar-card">
+
+<div class="calendar-header">
+
+<h3 id="calendarMonthLabel" class="calendar-month">January 2027</h3>
+
+<div class="calendar-nav">
+
+<button type="button" class="cal-nav-btn" id="prevMonthBtn" aria-label="Previous month">
+
+<img src="img/chevron-left.svg" alt="Previous" />
+
+</button>
+
+<button type="button" class="cal-nav-btn" id="nextMonthBtn" aria-label="Next month">
+
+<img src="img/chevron-right.svg" alt="Next" />
+
+</button>
+
+</div>
+
+</div>
+
+
+
+<div class="calendar-weekdays">
+
+<span>Mon</span>
+
+<span>Tue</span>
+
+<span>Wed</span>
+
+<span>Thu</span>
+
+<span>Fri</span>
+
+<span>Sat</span>
+
+<span>Sun</span>
+
+</div>
+
+
+
+<div class="calendar-grid" id="calendarGrid">
+
+<!-- Calendar days are generated dynamically by js/booking.js -->
+
+</div>
+
+
+
+<p id="calendarHelperText" class="calendar-helper">
+
+Highlighted dates have scheduled events available to select.
+
+</p>
+
+
+
+<div class="time-slots-block">
+
+<h3 class="time-slots-heading">Available Time Slots</h3>
+
+<div class="time-slots-grid" id="timeSlotsContainer">
+
+<!-- Time slot buttons are rendered by js/booking.js -->
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Right column: User Details Form -->
+
+<section class="step-section" aria-labelledby="step3Heading">
+
+<h2 id="step3Heading" class="section-heading">Step 3: Your Details</h2>
+
+
+
+<form class="card details-form" id="bookingForm" novalidate>
+
+<div class="form-group">
+
+<label for="fullName">Full Name</label>
+
+<input
+
+type="text"
+
+id="fullName"
+
+name="fullName"
+
+placeholder="Enter your full name"
+
+required
+
+/>
+
+<small class="error-msg" id="fullNameError"></small>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label for="emailAddress">Email Address</label>
+
+<input
+
+type="email"
+
+id="emailAddress"
+
+name="emailAddress"
+
+placeholder="Enter your email address"
+
+required
+
+/>
+
+<small class="error-msg" id="emailError"></small>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label for="phoneNumber">Phone Number</label>
+
+<input
+
+type="tel"
+
+id="phoneNumber"
+
+name="phoneNumber"
+
+placeholder="Enter your phone number"
+
+required
+
+/>
+
+<small class="error-msg" id="phoneError"></small>
+
+</div>
+
+
+
+<div class="form-group">
+
+<label for="additionalNotes">Additional Notes (Optional)</label>
+
+<textarea
+
+id="additionalNotes"
+
+name="additionalNotes"
+
+rows="3"
+
+placeholder="Any specific requirement or additional information......"
+
+></textarea>
+
+</div>
+
+
+
+<p id="selectionSummary" class="selection-summary">
+
+Selected: None yet — choose an event, date, and time slot.
+
+</p>
+
+
+
+<button type="submit" class="submit-booking-btn" id="confirmBookingBtn">
+
+Confirm Booking
+
+</button>
+
+</form>
+
+</section>
+
+</div>
+
+
+
+<!-- H. Step 4: Confirmation Section -->
+
+<section class="step-section confirmation-section" id="confirmationSection" aria-labelledby="step4Heading">
+
+<h2 id="step4Heading" class="section-heading">Step 4 :Booking Confirmation</h2>
+
+
+
+<div class="card confirmation-card">
+
+<div class="confirm-icon" aria-hidden="true">✓</div>
+
+<h3 class="confirm-heading">Your booking has been Confirmed.</h3>
+
+<p class="confirm-message">
+
+Thank you for booking with Thrive Community Hub, We look forward to seeing you
+
+</p>
+
+<p class="confirm-ref" id="bookingReference">Booking Reference : THC-2027-0018</p>
+
+
+
+<!-- Displays visitor's selected details dynamically (front-end demo) -->
+
+<div class="confirm-details-box" id="confirmedDetailsBox" hidden>
+
+<p id="confirmedEventLine"></p>
+
+<p id="confirmedVisitorLine"></p>
+
+<p class="demo-disclaimer">
+
+Front-end demonstration only: no server booking or automated email was sent.
+
+</p>
+
+</div>
+
+
+
+<a href="index.html" class="return-home-btn" id="returnHomeBtn">Return Home</a>
+
+</div>
+
+</section>
+
+
+
+<!-- What Happens Next -->
+
+<section class="info-box card" aria-labelledby="whatNextHeading">
+
+<h2 id="whatNextHeading" class="info-heading">What Happens Next?</h2>
+
+<p class="info-text">
+
+You will receive a reminder one day before your scheduled event, so you don&#39;t miss out!
+
+</p>
+
+</section>
+
+
+
+<!-- I. Help Section -->
+
+<section class="help-banner" aria-labelledby="helpHeading">
+
+<div class="help-left">
+
+<img src="img/rectangle-206.png" alt="Community Hub support" class="help-image" />
+
+<div class="help-copy">
+
+<h2 id="helpHeading" class="help-heading">Need Help With Your Booking?</h2>
+
+<p class="help-text">
+
+Having trouble completing your booking? Our team is here to help with any questions or assistance you may need.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<a href="contact.html" class="help-contact-btn">
+
+<img src="img/mail.svg" alt="" class="help-mail-icon" />
+
+<span>Contact Us</span>
+
+</a>
+
+</section>
+
+</main>
+
+
+
+<!-- J. Footer -->
+
+<footer class="site-footer">
+
+<div class="footer-grid">
+
+<div class="footer-col">
+
+<h3 class="footer-title">Contact Us</h3>
+
+<p class="footer-text">
+
+Email: thrivecommunity@gmail.com<br />
+
+Phone: +44 1234 565069<br />
+
+Location: Community Hub
+
+</p>
+
+</div>
+
+
+
+<div class="footer-col">
+
+<h3 class="footer-title">Resources</h3>
+
+<p class="footer-text">
+
+<a href="resources.html">Health Resources</a><br />
+
+<a href="resources.html">Community Guides</a><br />
+
+<a href="faq.html">Helpful Information</a>
+
+</p>
+
+</div>
+
+
+
+<div class="footer-col">
+
+<h3 class="footer-title">Community Hub</h3>
+
+<p class="footer-text mono-text">
+
+<a href="index.html">Home</a><br />
+
+<a href="services.html">Services</a><br />
+
+<a href="events.html">Events</a>
+
+</p>
+
+</div>
+
+
+
+<div class="footer-col">
+
+<h3 class="footer-title">Privacy Policy</h3>
+
+<p class="footer-text mono-text">
+
+Your Privacy<br />
+
+Data Protection<br />
+
+Cookie Policy
+
+</p>
+
+</div>
+
+
+
+<div class="footer-col">
+
+<h3 class="footer-title">TERMS &amp; CONDITIONS</h3>
+
+<p class="footer-text">
+
+Social Links<br />
+
+Community Guidelines<br />
+
+Accessibility
+
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+</div>
+
+
+
+<script src="js/booking.js"></script>
+
+</body>
+
+</html>

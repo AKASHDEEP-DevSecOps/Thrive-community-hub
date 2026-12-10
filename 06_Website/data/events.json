@@ -1,0 +1,82 @@
+[
+  {
+    "id": "community-yoga",
+    "title": "Community yoga",
+    "shortTitle": "Community Yoga",
+    "section": "featured",
+    "category": "Fitness",
+    "month": "JAN",
+    "day": "18",
+    "dateLabel": "18 January 2027",
+    "time": "10:00 AM - 11:00 AM",
+    "description": "Enjoy a relaxing yoga session suitable for all fitness levels.",
+    "bookingUrl": "booking.html?event=community-yoga"
+  },
+  {
+    "id": "wellbeing-workshop",
+    "title": "Wellbeing Workshop",
+    "shortTitle": "Wellbeing Workshop",
+    "section": "featured",
+    "category": "Health",
+    "month": "JAN",
+    "day": "20",
+    "dateLabel": "20 January 2027",
+    "time": "2:00 PM - 3:00 PM",
+    "description": "Learn simple ways to improve your mental health and wellbeing.",
+    "bookingUrl": "booking.html?event=wellbeing-workshop"
+  },
+  {
+    "id": "family-fun-day",
+    "title": "Family Fun Day",
+    "shortTitle": "Family Fun Day",
+    "section": "featured",
+    "category": "Family",
+    "month": "JAN",
+    "day": "25",
+    "dateLabel": "25 January 2027",
+    "time": "11:00 AM - 4:00 PM",
+    "description": "Enjoy fun activities, games and quality time with your family.",
+    "bookingUrl": "booking.html?event=family-fun-day"
+  },
+  {
+    "id": "community-gardening",
+    "title": "Community Gardening",
+    "shortTitle": "Community Gardening",
+    "section": "upcoming",
+    "category": "Community",
+    "month": "JAN",
+    "day": "28",
+    "dateLabel": "28 January 2027",
+    "time": "10:00 AM - 12:00 PM",
+    "description": "Help grow a greener community while learning gardening skills and meeting new people.",
+    "bookingUrl": "booking.html?event=community-gardening"
+  },
+  {
+    "id": "youth-skills-workshops",
+    "title": "Youth Skills Workshops",
+    "shortTitle": "Youth Skills",
+    "section": "upcoming",
+    "category": "Education",
+    "month": "FEB",
+    "day": "02",
+    "dateLabel": "2 February 2027",
+    "time": "1:00 PM - 3:00 PM",
+    "description": "Build confidence, develop practical skills and connect with other young people.",
+    "bookingUrl": "booking.html?event=youth-skills-workshops"
+  },
+  {
+    "id": "community-walking-group",
+    "title": "Community Walking Group",
+    "shortTitle": "Walking Group",
+    "section": "upcoming",
+    "category": "Fitness",
+    "month": "FEB",
+    "day": "05",
+    "dateLabel": "5 February 2027",
+    "time": "9:30 AM - 10:30 AM",
+    "description": "Enjoy a refreshing walk, stay active and meet friendly people in your community.",
+    "bookingUrl": "booking.html?event=community-walking-group"
+  }
+]
+```[cite: 8]
+

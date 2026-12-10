@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mental-health-resources",
+    "section": "category",
+    "title": "Mental Health Resources",
+    "actionLabel": "View Resources",
+    "targetUrl": "services.html",
+    "description": "Support guides, coping tools, and wellbeing services for everyday mental health."
+  },
+  {
+    "id": "family-support-resources",
+    "section": "category",
+    "title": "Family Support  Resources",
+    "actionLabel": "View Resources",
+    "targetUrl": "services.html",
+    "description": "Guidance and local family support options for parents, carers, and households."
+  },
+  {
+    "id": "fitness-guides",
+    "section": "category",
+    "title": "Fitness Guides",
+    "actionLabel": "View Resources",
+    "targetUrl": "events.html",
+    "description": "Beginner-friendly movement routines, walking groups, and active living sessions."
+  },
+  {
+    "id": "community-support",
+    "section": "category",
+    "title": "Community Support",
+    "actionLabel": "View Resources",
+    "targetUrl": "events.html",
+    "description": "Local workshops, gardening groups, and community connection programmes."
+  },
+  {
+    "id": "pdf-guide",
+    "section": "downloadable",
+    "title": "PDF Guide",
+    "actionLabel": "Download",
+    "fileName": "thrive-community-pdf-guide.txt",
+    "content": "Thrive Community Hub – PDF Guide\n\nPractical overview of community support, wellbeing habits, and hub sessions.\nContact: thrivecommunity@gmail.com | +44 1234 565069"
+  },
+  {
+    "id": "information-packs",
+    "section": "downloadable",
+    "title": "Information Packs",
+    "actionLabel": "Download",
+    "fileName": "thrive-community-information-packs.txt",
+    "content": "Thrive Community Hub – Information Packs\n\nHelpful information packs covering hub programmes, local support, and guidance.\nContact: thrivecommunity@gmail.com | +44 1234 565069"
+  },
+  {
+    "id": "care-resources",
+    "section": "downloadable",
+    "title": "Care Resources",
+    "actionLabel": "Download",
+    "fileName": "thrive-community-care-resources.txt",
+    "content": "Thrive Community Hub – Care Resources\n\nSupport notes and care resources for individuals and families in the community.\nContact: thrivecommunity@gmail.com | +44 1234 565069"
+  },
+  {
+    "id": "wellbeing-book",
+    "section": "downloadable",
+    "title": "Wellbeing book",
+    "actionLabel": "Download",
+    "fileName": "thrive-community-wellbeing-book.txt",
+    "content": "Thrive Community Hub – Wellbeing Book\n\nEveryday reflections and practical steps for personal and community wellbeing.\nContact: thrivecommunity@gmail.com | +44 1234 565069"
+  }
+]

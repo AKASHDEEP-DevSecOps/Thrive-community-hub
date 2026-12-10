@@ -1,0 +1,23 @@
+[
+  {
+    "id": "new-community-garden",
+    "title": "New Community Garden Opens",
+    "date": "Dec 10, 2026",
+    "image": "img/rectangle-184.png",
+    "link": "events.html"
+  },
+  {
+    "id": "free-health-wellbeing-workshop",
+    "title": "Free Health and Wellbeing Workshop",
+    "date": "Dec 21, 2026",
+    "image": "img/rectangle-188.png",
+    "link": "events.html"
+  },
+  {
+    "id": "volunteers-make-a-difference",
+    "title": "Volunteers Make a Difference",
+    "date": "Dec 29, 2026",
+    "image": "img/rectangle-189.png",
+    "link": "resources.html"
+  }
+]

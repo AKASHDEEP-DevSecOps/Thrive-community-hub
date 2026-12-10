@@ -1,0 +1,32 @@
+[
+  {
+    "id": "book-event",
+    "question": "How do I book an event?",
+    "answerHtml": "You can browse all upcoming sessions on the <a href=\"events.html\" class=\"inline-link\">Events</a> page and click <strong>Book Now →</strong>, or go directly to the <a href=\"booking.html\" class=\"inline-link\">Booking</a> page to select an event, choose your preferred date and time, and submit your details.",
+    "keywords": "book event booking reserve session workshop"
+  },
+  {
+    "id": "services-free",
+    "question": "Are services free?",
+    "answerHtml": "Yes, core community support sessions, wellbeing workshops, and local group activities at Thrive Community Hub are free for community members. Visit the <a href=\"services.html\" class=\"inline-link\">Services</a> page for full details on available programmes.",
+    "keywords": "free cost price services support charge"
+  },
+  {
+    "id": "contact-support",
+    "question": "How do i contact support?",
+    "answerHtml": "You can reach our team via the <a href=\"contact.html\" class=\"inline-link\">Contact</a> page, email us at <strong>thrivecommunity@gmail.com</strong>, or call <strong>+44 1234 565069</strong> during hub opening hours.",
+    "keywords": "contact support email phone help team"
+  },
+  {
+    "id": "cancel-booking",
+    "question": "How can i cancel a booking?",
+    "answerHtml": "If you need to cancel or reschedule a session, please let our support team know as early as possible through the <a href=\"contact.html\" class=\"inline-link\">Contact</a> page or by emailing <strong>thrivecommunity@gmail.com</strong> with your booking details.",
+    "keywords": "cancel booking reschedule change appointment"
+  },
+  {
+    "id": "online-services",
+    "question": "Are online services avaialble?",
+    "answerHtml": "Yes, selected wellbeing check-ins and support sessions can be arranged online or by phone when in-person attendance isn't practical. Check <a href=\"services.html\" class=\"inline-link\">Services</a> or ask when booking.",
+    "keywords": "online services virtual remote available video"
+  }
+]

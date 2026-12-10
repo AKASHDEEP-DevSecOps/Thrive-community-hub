@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <title>Thrive Community Hub – Services</title>
+  <link rel="stylesheet" href="css/globals.css" />
+  <link rel="stylesheet" href="css/services.css" />
+</head>
+<body>
+  <div class="services-page" id="servicesPageRoot">
+    <!-- Navigation Bar -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">Thrive Community Hub</a>
+
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="index.html">Home</a>
+          <a href="services.html" aria-current="page">Services</a>
+          <a href="events.html">Events</a>
+          <a href="resources.html">Resources</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="search-btn" id="headerSearchToggleBtn" aria-label="Search">🔍</button>
+          <button type="button" class="login-btn" id="loginDemoBtn">Login</button>
+          <button type="button" class="menu-toggle-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+        </div>
+      </div>
+
+      <div class="search-drawer" id="headerSearchDrawer" hidden>
+        <form id="headerSearchForm" class="search-form">
+          <input
+            type="search"
+            id="headerSearchInput"
+            placeholder="Search pages or topics (e.g. booking, events, resources, faq)..."
+            aria-label="Search website"
+          />
+          <button type="submit">Search</button>
+          <span id="headerSearchStatus" class="search-status"></span>
+        </form>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">Our Community<br />Services</h1>
+          <p class="hero-subtitle">
+            Discover the support, guidance and activities available to help individuals and families thrive in our community.
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <img src="img/rectangle-150.png" alt="Community services and wellbeing" class="hero-image" />
+        </div>
+      </div>
+    </section>
+
+    <main class="container main-content">
+      <!-- Explore Our Services -->
+      <section class="page-section" aria-labelledby="exploreServicesHeading">
+        <h2 id="exploreServicesHeading" class="section-heading centered">Explore Our Services</h2>
+
+        <div class="explore-grid">
+          <article class="card explore-card">
+            <img src="img/rectangle-163.png" alt="Mental Health Support" class="explore-image" />
+            <h3 class="explore-title">Mental Health Support</h3>
+            <p class="explore-desc">
+              Access friendly and confidential support to improve your mental wellbeing, manage stress and build emotional resilience.
+            </p>
+            <a href="#servicesListSection" class="btn-small" data-jump-category="Mental Health">Learn More →</a>
+          </article>
+
+          <article class="card explore-card">
+            <img src="img/rectangle-164.png" alt="Family Support" class="explore-image" />
+            <h3 class="explore-title">Family Support</h3>
+            <p class="explore-desc">
+              Find helpful guidance, family services and community support to help families grow and thrive.
+            </p>
+            <a href="#servicesListSection" class="btn-small" data-jump-category="Family Support">Learn More →</a>
+          </article>
+
+          <article class="card explore-card">
+            <img src="img/rectangle-166.png" alt="Physical Activities" class="explore-image" />
+            <h3 class="explore-title">Physical Activities</h3>
+            <p class="explore-desc">
+              Find helpful guidance, family services and community support to help families grow and thrive.
+            </p>
+            <a href="#servicesListSection" class="btn-small" data-jump-category="Physical Activities">Learn More →</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Search Services -->
+      <section class="page-section" aria-labelledby="searchServicesHeading">
+        <h2 id="searchServicesHeading" class="section-heading centered">Search Services</h2>
+
+        <form class="service-search-box" id="serviceSearchForm">
+          <input
+            type="text"
+            id="serviceSearchInput"
+            placeholder="What service are you looking for?"
+            aria-label="What service are you looking for?"
+          />
+          <button type="submit" class="service-search-icon-btn" aria-label="Search services">🔍</button>
+        </form>
+      </section>
+
+      <!-- Filter Services -->
+      <section class="filter-panel" aria-labelledby="filterServicesHeading">
+        <div class="filter-header">
+          <h2 id="filterServicesHeading" class="filter-title">Filter Services</h2>
+          <button type="button" class="clear-filters-btn" id="clearFiltersBtn">Reset Filters</button>
+        </div>
+
+        <div class="filter-options" id="serviceFilterOptions">
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Mental Health" />
+            <span>Mental Health</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Family Support" />
+            <span>Family Support</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Physical Activities" />
+            <span>Physical Activities</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Youth Support" />
+            <span>Youth Support</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Elderly Support" />
+            <span>Elderly Support</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Detailed Services List (populated from data/services.json) -->
+      <section class="services-list-section" id="servicesListSection" aria-label="Service Details">
+        <p id="servicesResultStatus" class="results-status" aria-live="polite"></p>
+        <div id="servicesDetailList" class="services-detail-list">
+          <!-- Populated dynamically by js/services.js -->
+        </div>
+      </section>
+
+      <!-- Need Help Finding a Service Banner -->
+      <section class="help-banner" aria-labelledby="helpBannerHeading">
+        <img src="img/rectangle-206.png" alt="Community support advisor" class="help-banner-img" />
+        <div class="help-banner-copy">
+          <h2 id="helpBannerHeading" class="help-banner-title">Need Help Finding a Service ?</h2>
+          <p class="help-banner-desc">
+            Our team is here to help. Get in touch with us for personalised support.
+          </p>
+        </div>
+        <a href="contact.html" class="help-contact-btn">
+          <img src="img/mail.svg" alt="" class="help-mail-icon" />
+          <span>Contact Us</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-title">Contact Us</h3>
+          <p class="footer-text">
+            Email: thrivecommunity@gmail.com<br />
+            Phone: +44 1234 565069<br />
+            Location: Community Hub
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Resources</h3>
+          <p class="footer-text">
+            <a href="resources.html">Health Resources</a><br />
+            <a href="resources.html">Community Guides</a><br />
+            <a href="faq.html">Helpful Information</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Contact Us</h3>
+          <p class="footer-text mono-text">
+            Facebook<br />
+            Instagram<br />
+            LinkedIn
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Privacy Policy</h3>
+          <p class="footer-text mono-text">
+            Your Privacy<br />
+            Data Protection<br />
+            Cookie Policy
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">TERMS &amp; CONDITIONS</h3>
+          <p class="footer-text">
+            Your Privacy<br />
+            Data Protection<br />
+            Cookie Policy
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/services.js"></script>
+</body>
+</html>
+```[cite: 5, 6]
+
+Let me know once `services.html` is saved, and next we will create **`css/services.css`**!

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Thrive Community Hub - FAQ</title>
+    <link rel="stylesheet" href="css/faq.css" />
+  </head>
+  <body>
+    <div class="site-wrapper">
+      <!-- Top Navigation Bar -->
+      <header class="site-header">
+        <div class="header-inner">
+          <a href="index.html" class="brand-logo">Thrive Community Hub</a>
+
+          <nav class="nav-links" aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="events.html">Events</a>
+            <a href="resources.html">Resources</a>
+            <a href="faq.html" class="active" aria-current="page">FAQ</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              type="button"
+              id="headerSearchToggleBtn"
+              class="icon-btn"
+              aria-label="Search site"
+              aria-expanded="false"
+              aria-controls="headerSearchDrawer"
+            >
+              🔍
+            </button>
+            <button type="button" id="loginDemoBtn" class="login-btn">Login</button>
+            <button
+              type="button"
+              id="mobileMenuBtn"
+              class="mobile-menu-btn"
+              aria-label="Toggle navigation menu"
+            >
+              ☰
+            </button>
+          </div>
+        </div>
+
+        <!-- Expandable Header Search Drawer -->
+        <div id="headerSearchDrawer" class="header-search-drawer" hidden>
+          <form id="headerSearchForm" class="header-search-form">
+            <input
+              type="search"
+              id="headerSearchInput"
+              class="header-search-input"
+              placeholder="Search pages or topics (e.g., services, events, booking, contact)..."
+              aria-label="Search site pages"
+            />
+            <button type="submit" class="header-search-submit">Go</button>
+          </form>
+          <p id="headerSearchStatus" class="header-search-status" role="status"></p>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero Section -->
+        <section class="hero-section" aria-labelledby="faqHeroHeading">
+          <div class="hero-inner">
+            <div class="hero-content">
+              <h1 id="faqHeroHeading" class="hero-title">Frequently Asked<br />Questions</h1>
+              <p class="hero-subtitle">
+                Find answers to common questions about our services, events and community support.
+              </p>
+            </div>
+
+            <div class="hero-media">
+              <img
+                src="img/rectangle-305.png"
+                alt="Community members talking together in a welcoming hub space"
+                class="hero-image"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- Search FAQs Section -->
+        <section class="page-section" aria-labelledby="searchFaqHeading">
+          <h2 id="searchFaqHeading" class="section-heading">Search FAQs</h2>
+
+          <form id="faqSearchForm" class="faq-search-box" role="search">
+            <input
+              type="search"
+              id="faqSearchInput"
+              class="faq-search-input"
+              placeholder="Search questions..."
+              aria-label="Search questions"
+            />
+            <button type="submit" class="faq-search-btn" aria-label="Submit FAQ search">🔍</button>
+          </form>
+
+          <p id="faqResultStatus" class="faq-result-status" role="status">
+            Showing all 5 frequently asked questions.
+          </p>
+
+          <!-- Accordion FAQ List -->
+          <div id="faqAccordionList" class="faq-accordion-list">
+            <article class="faq-item" data-keywords="book event booking reserve session workshop">
+              <button type="button" class="faq-question-btn" aria-expanded="false">
+                <span class="faq-question-text">How do I book an event?</span>
+                <img src="img/chevron-down-4.svg" alt="" class="faq-chevron" />
+              </button>
+              <div class="faq-answer-panel" hidden>
+                <p>
+                  You can browse all upcoming sessions on the
+                  <a href="events.html" class="inline-link">Events</a> page and click
+                  <strong>Book Now →</strong>, or go directly to the
+                  <a href="booking.html" class="inline-link">Booking</a> page to select an event,
+                  choose your preferred date and time, and submit your details.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-keywords="free cost price services support charge">
+              <button type="button" class="faq-question-btn" aria-expanded="false">
+                <span class="faq-question-text">Are services free?</span>
+                <img src="img/chevron-down-4.svg" alt="" class="faq-chevron" />
+              </button>
+              <div class="faq-answer-panel" hidden>
+                <p>
+                  Yes, core community support sessions, wellbeing workshops, and local group
+                  activities at Thrive Community Hub are free for community members. Visit the
+                  <a href="services.html" class="inline-link">Services</a> page for full details on
+                  available programmes.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-keywords="contact support email phone help team">
+              <button type="button" class="faq-question-btn" aria-expanded="false">
+                <span class="faq-question-text">How do i contact support?</span>
+                <img src="img/chevron-down-4.svg" alt="" class="faq-chevron" />
+              </button>
+              <div class="faq-answer-panel" hidden>
+                <p>
+                  You can reach our team via the
+                  <a href="contact.html" class="inline-link">Contact</a> page, email us at
+                  <strong>thrivecommunity@gmail.com</strong>, or call
+                  <strong>+44 1234 565069</strong> during hub opening hours.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-keywords="cancel booking reschedule change appointment">
+              <button type="button" class="faq-question-btn" aria-expanded="false">
+                <span class="faq-question-text">How can i cancel a booking?</span>
+                <img src="img/chevron-down-4.svg" alt="" class="faq-chevron" />
+              </button>
+              <div class="faq-answer-panel" hidden>
+                <p>
+                  If you need to cancel or reschedule a session, please let our support team know
+                  as early as possible through the
+                  <a href="contact.html" class="inline-link">Contact</a> page or by emailing
+                  <strong>thrivecommunity@gmail.com</strong> with your booking details.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-keywords="online services virtual remote available video">
+              <button type="button" class="faq-question-btn" aria-expanded="false">
+                <span class="faq-question-text">Are online services avaialble?</span>
+                <img src="img/chevron-down-4.svg" alt="" class="faq-chevron" />
+              </button>
+              <div class="faq-answer-panel" hidden>
+                <p>
+                  Yes, selected wellbeing check-ins and support sessions can be arranged online or
+                  by phone when in-person attendance isn't practical. Check
+                  <a href="services.html" class="inline-link">Services</a> or ask when booking.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Still Have Questions Banner -->
+        <section class="page-section" aria-label="Still have questions support banner">
+          <div class="cta-banner">
+            <img
+              src="img/rectangle-206.png"
+              alt="Support adviser ready to help community members"
+              class="cta-banner-img"
+            />
+            <div class="cta-banner-text">
+              <h2 class="cta-banner-title">Still Have Questions ?</h2>
+              <p class="cta-banner-desc">
+                Our team is here to help. Get in touch with us personalised support.
+              </p>
+            </div>
+            <a href="contact.html" class="cta-banner-btn">
+              <img src="img/mail.svg" alt="" class="cta-mail-icon" />
+              <span>Contact Us</span>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-col">
+            <h3 class="footer-heading">Contact Us</h3>
+            <p class="footer-text">
+              Email: thrivecommunity@gmail.com<br />
+              Phone: +44 1234 565069<br />
+              Location: Community Hub
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Resources</h3>
+            <ul class="footer-links">
+              <li><a href="resources.html">Health Resources</a></li>
+              <li><a href="resources.html">Community Guides</a></li>
+              <li><a href="resources.html">Helpful Information</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Contact Us</h3>
+            <ul class="footer-links mono-links">
+              <li><a href="contact.html">Facebook</a></li>
+              <li><a href="contact.html">Instagram</a></li>
+              <li><a href="contact.html">LinkedIn</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Privacy Policy</h3>
+            <ul class="footer-links mono-links">
+              <li><a href="faq.html">Your Privacy</a></li>
+              <li><a href="faq.html">Data Protection</a></li>
+              <li><a href="faq.html">Cookie Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading mono-heading">TERMS &amp; CONDITIONS</h3>
+            <ul class="footer-links">
+              <li><a href="faq.html">Your Privacy</a></li>
+              <li><a href="faq.html">Data Protection</a></li>
+              <li><a href="faq.html">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/faq.js"></script>
+  </body>
+</html>

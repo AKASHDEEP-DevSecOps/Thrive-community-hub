@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <title>Thrive Community Hub – Events</title>
+  <link rel="stylesheet" href="css/globals.css" />
+  <link rel="stylesheet" href="css/events.css" />
+</head>
+<body>
+  <div class="events-page" id="eventsPageRoot">
+    <!-- Navigation Bar -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">Thrive Community Hub</a>
+
+        <nav class="nav-links" aria-label="Main Navigation">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="events.html" aria-current="page">Events</a>
+          <a href="resources.html">Resources</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="search-btn" id="headerSearchToggleBtn" aria-label="Search">🔍</button>
+          <button type="button" class="login-btn" id="loginDemoBtn">Login</button>
+          <button type="button" class="menu-toggle-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+        </div>
+      </div>
+
+      <div class="search-drawer" id="headerSearchDrawer" hidden>
+        <form id="headerSearchForm" class="search-form">
+          <input
+            type="search"
+            id="headerSearchInput"
+            placeholder="Search pages or topics (e.g. booking, services, resources, faq)..."
+            aria-label="Search website"
+          />
+          <button type="submit">Search</button>
+          <span id="headerSearchStatus" class="search-status"></span>
+        </form>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">Community<br />Events</h1>
+          <p class="hero-subtitle">
+            Discover wellbeing activities and workshops<br />in your community
+          </p>
+
+          <div class="hero-highlights" aria-label="Event Highlights">
+            <div class="highlight-item">
+              <img src="img/calendar.svg" alt="" class="highlight-icon" />
+              <span>Regular Events</span>
+            </div>
+            <span class="highlight-divider" aria-hidden="true"></span>
+            <div class="highlight-item">
+              <img src="img/heart.svg" alt="" class="highlight-icon" />
+              <span>Wellbeing Activities</span>
+            </div>
+            <span class="highlight-divider" aria-hidden="true"></span>
+            <div class="highlight-item">
+              <img src="img/user.svg" alt="" class="highlight-icon" />
+              <span>Everyone Welcome</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="img/rectangle-150.png" alt="Community events and workshops" class="hero-image" />
+        </div>
+      </div>
+    </section>
+
+    <main class="container main-content">
+      <!-- Search Events -->
+      <section class="page-section" aria-labelledby="searchEventsHeading">
+        <h2 id="searchEventsHeading" class="section-heading">Search Events</h2>
+
+        <form class="event-search-box" id="eventSearchForm">
+          <input
+            type="text"
+            id="eventSearchInput"
+            placeholder="Search for events....."
+            aria-label="Search for events"
+          />
+          <button type="submit" class="event-search-icon-btn" aria-label="Search events">🔍</button>
+        </form>
+      </section>
+
+      <!-- Filter Events -->
+      <section class="filter-panel" aria-labelledby="filterEventsHeading">
+        <div class="filter-header">
+          <h2 id="filterEventsHeading" class="filter-title">Filter Events</h2>
+          <button type="button" class="clear-filters-btn" id="clearEventFiltersBtn">Reset Filters</button>
+        </div>
+
+        <div class="filter-options" id="eventFilterOptions">
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Health" />
+            <span>Health</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Fitness" />
+            <span>Fitness</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Family" />
+            <span>Family</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Education" />
+            <span>Education</span>
+          </label>
+          <label class="filter-checkbox">
+            <input type="checkbox" value="Community" />
+            <span>Community</span>
+          </label>
+        </div>
+      </section>
+
+      <p id="eventsResultStatus" class="results-status" aria-live="polite"></p>
+
+      <!-- Featured Events -->
+      <section class="page-section" id="featuredEventsSection" aria-labelledby="featuredEventsHeading">
+        <h2 id="featuredEventsHeading" class="section-heading">Featured Events</h2>
+        <div id="featuredEventsGrid" class="events-grid">
+          <!-- Populated dynamically by js/events.js -->
+        </div>
+      </section>
+
+      <!-- Upcoming Events -->
+      <section class="page-section" id="upcomingEventsSection" aria-labelledby="upcomingEventsHeading">
+        <h2 id="upcomingEventsHeading" class="section-heading">Upcoming Events</h2>
+        <div id="upcomingEventsGrid" class="events-grid">
+          <!-- Populated dynamically by js/events.js -->
+        </div>
+      </section>
+
+      <!-- Modern Date Picker & Event Calendar Popover -->
+      <section class="page-section" id="eventCalendarSection" aria-labelledby="eventCalendarHeading">
+        <div class="calendar-topbar">
+          <div>
+            <h2 id="eventCalendarHeading" class="section-heading">Event Calendar</h2>
+            <p class="calendar-subtitle">
+              Click the calendar bar to open the date picker and view or book scheduled community events.
+            </p>
+          </div>
+
+          <div class="date-picker-wrapper" id="eventDatePickerWrapper">
+            <button
+              type="button"
+              id="datePickerTrigger"
+              class="date-picker-trigger"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-controls="calendarPopover"
+            >
+              <span class="date-picker-left">
+                <img src="img/calendar.svg" alt="" class="date-picker-icon" />
+                <span id="selectedDateDisplay">Select Event Date (Jan 2027)</span>
+              </span>
+              <span class="date-picker-caret" aria-hidden="true">▾</span>
+            </button>
+
+            <button type="button" id="clearDateFilterBtn" class="clear-date-btn" hidden>
+              Show All Dates
+            </button>
+
+            <!-- Floating Modern Calendar Popover -->
+            <div
+              id="calendarPopover"
+              class="calendar-popover"
+              role="dialog"
+              aria-label="Choose event date"
+              hidden
+            >
+              <div class="popover-header">
+                <button type="button" id="prevMonthBtn" class="month-arrow-btn" aria-label="Previous Month">‹</button>
+                <span id="calendarMonthLabel" class="calendar-month-label">January 2027</span>
+                <button type="button" id="nextMonthBtn" class="month-arrow-btn" aria-label="Next Month">›</button>
+              </div>
+
+              <div class="popover-weekdays" aria-hidden="true">
+                <div>Mo</div>
+                <div>Tu</div>
+                <div>We</div>
+                <div>Th</div>
+                <div>Fr</div>
+                <div>Sa</div>
+                <div>Su</div>
+              </div>
+
+              <div id="calendarDaysGrid" class="popover-days-grid"></div>
+
+              <div class="popover-footer">
+                <span class="legend-dot"></span>
+                <span>Blue dot = Event scheduled (click date to filter or book)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Selected Date Quick Preview Card -->
+        <div id="selectedDateEventPreview" class="selected-date-preview" hidden></div>
+      </section>
+
+      <!-- Need Help Finding Events Banner -->
+      <section class="help-banner" aria-labelledby="helpBannerHeading">
+        <img src="img/rectangle-206.png" alt="Community support advisor" class="help-banner-img" />
+        <div class="help-banner-copy">
+          <h2 id="helpBannerHeading" class="help-banner-title">Need Help Finding Events ?</h2>
+          <p class="help-banner-desc">
+            “Not sure which event is right for you? Get in touch with our team and we'll help you find activities that suit your interests.”
+          </p>
+        </div>
+        <a href="contact.html" class="help-contact-btn">
+          <img src="img/mail.svg" alt="" class="help-mail-icon" />
+          <span>Contact Us</span>
+        </a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3 class="footer-title">Contact Us</h3>
+          <p class="footer-text">
+            Email:thrivecommunity@gmail.com<br />
+            Phone: +44 1234 565069<br />
+            Location: Community Hub
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Resources</h3>
+          <p class="footer-text">
+            <a href="resources.html">Health Resources</a><br />
+            <a href="resources.html">Community Guides</a><br />
+            <a href="faq.html">Helpful Information</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Contact Us</h3>
+          <p class="footer-text mono-text">
+            Facebook<br />
+            Instagram<br />
+            LinkedIn
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">Privacy Policy</h3>
+          <p class="footer-text mono-text">
+            Your Privacy<br />
+            Data Protection<br />
+            Cookie Policy
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-title">TERMS &amp; CONDITIONS</h3>
+          <p class="footer-text">
+            Your Privacy<br />
+            Data Protection<br />
+            Cookie Policy
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/events.js"></script>
+</body>
+</html>
